@@ -18,11 +18,11 @@ const Navbar = () => {
             href: '/equipment', 
             icon: <img src="/icons/equipment.svg" className="w-5 h-5" />
         },
-        { 
-            name: 'Checkouts', 
-            href: '/checkout', 
-            icon: <img src='/icons/checkout.svg' className="w-5 h-5" />
-        },
+        // { 
+        //     name: 'Checkouts', 
+        //     href: '/checkout', 
+        //     icon: <img src='/icons/checkout.svg' className="w-5 h-5" />
+        // },
         { 
             name: 'Profile', 
             href: '/profile', 
